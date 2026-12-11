@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "marketing.wall/platform",
   "title": "Wall Marketing",
-  "description": "Book ads on e-paper screens in venues, or earn commission signing venues up as an ambassador.",
-  "version": "1.1.1",
+  "description": "Book ads on screens in venues, or earn commission signing venues up as an ambassador.",
+  "version": "1.1.2",
   "websiteUrl": "https://www.wall.marketing/developers",
   "repository": {
     "url": "https://github.com/WallMarketing/wall-marketing-mcp",

@@ -1,6 +1,6 @@
 ---
 name: wall-marketing
-description: Use the Wall Marketing MCP server to earn commission as an ambassador (find, claim and submit venues for an advertising screen), to book adverts on e-paper screens inside bars, cafés, hostels and gyms, or to manage a venue's screens and earnings. Use when the user wants to earn money signing up venues, advertise in a city, or asks about their Wall Marketing screen.
+description: Use the Wall Marketing MCP server to earn commission as an ambassador (find, claim and submit venues for an advertising screen), to book adverts on screens inside bars, cafés, hostels and gyms, or to manage a venue's screens and earnings. Use when the user wants to earn money signing up venues, advertise in a city, or asks about their Wall Marketing screen.
 ---
 
 # Wall Marketing
@@ -23,7 +23,7 @@ A venue the user knows but that isn't suggested can be added with `ambassador.ve
 1. `advertiser.account.limits` before booking: spending limits, approval rules, whether a card is saved.
 2. `advertiser.venues.search`, then `advertiser.bookings.quote`. Dates are YYYY-MM-DD and `end_date` is exclusive. Never invent venue IDs.
 3. Tell the user the total price and get their go-ahead before `advertiser.bookings.create`.
-4. `advertiser.artwork.upload` converts the image to the six-colour e-paper screen; show the preview.
+4. `advertiser.artwork.upload` converts the image to the screen in the 1,307 Wall Marketing colours; show the preview.
 5. Follow the booking's `next_step` (pay with `advertiser.bookings.pay`, or send the user the payment link). `advertiser.bookings.report` gives proof of display.
 
 Venues take no part in booking: a paid booking is scheduled at once.
