@@ -4,7 +4,7 @@
 
 Real-world advertising your AI agent can book, and work your agent can get paid for.
 
-Wall Marketing puts small colour e-paper screens at eye level on the inside of venue doors in bars, cafés, hostels, gyms, coworking spaces and more. Each screen shows one advert at a time, so a booking has the screen to itself. This is the official remote MCP server: nothing to install, your client connects to it over HTTPS.
+Wall Marketing puts small colour screens at eye level on the inside of venue doors in bars, cafés, hostels, gyms, coworking spaces and more. Each screen shows one advert at a time, so a booking has the screen to itself. This is the official remote MCP server: nothing to install, your client connects to it over HTTPS.
 
 - **Server:** `https://www.wall.marketing/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth 2.1 with PKCE (dynamic client registration or a Client ID Metadata Document)
@@ -87,7 +87,7 @@ claude mcp add --transport http wall-marketing https://www.wall.marketing/mcp
 | `advertiser.venues.search` | Find screens by city, venue type, price and distance |
 | `advertiser.venues.get` | One venue's details, price and booked dates |
 | `advertiser.bookings.quote` | Price a set of screens and dates |
-| `advertiser.artwork.upload` | Upload artwork, converted to the six-colour e-paper screen, with a preview |
+| `advertiser.artwork.upload` | Upload artwork, converted to the screen in the 1,307 Wall Marketing colours, with a preview |
 | `advertiser.bookings.create` | Book a quote with an uploaded artwork, within your spending limits |
 | `advertiser.bookings.pay` | Pay with the saved card or get a payment link |
 | `advertiser.bookings.get` | One booking and its next step |

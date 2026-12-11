@@ -1,7 +1,7 @@
 {
   "identifier": "wall-marketing",
   "name": "Wall Marketing",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Book real-world advertising on screens inside bars, cafés, hostels and gyms, earn commission signing venues up as an ambassador, or host a screen and earn from every advert.",
   "author": "Wall Marketing",
   "authorUrl": "https://github.com/WallMarketing",
@@ -21,7 +21,7 @@
   "tools": [
     {
       "name": "advertiser.venues.search",
-      "description": "Find Wall Marketing screens: small e-paper screens at eye level on the inside of venue doors (bars, cafes, hostels, gyms, coworking spaces). Each screen shows one advert at a time, so a booking has the screen to itself. Filter by city or address text, venue type, price, distance from a point, and free dates. Prices are per screen per day in US dollars.",
+      "description": "Find Wall Marketing screens: small screens at eye level on the inside of venue doors (bars, cafes, hostels, gyms, coworking spaces). Each screen shows one advert at a time, so a booking has the screen to itself. Filter by city or address text, venue type, price, distance from a point, and free dates. Prices are per screen per day in US dollars.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -154,7 +154,7 @@
     },
     {
       "name": "advertiser.artwork.upload",
-      "description": "Upload the advert artwork from a public https image URL (PNG or JPEG) or base64. It is converted to the screen's 800 × 480 six-colour e-paper format (render bold, the default, for flat-colour graphics and text; smooth for photos; or auto) and checked for nudity and profanity. Returns a creative_id and an image of what the screen will show. Photos work; large, high-contrast words read best from a distance.",
+      "description": "Upload the advert artwork from a public https image URL (PNG or JPEG) or base64. It is converted to the screen's 800 × 480 format in the 1,307 Wall Marketing colours (solid, no dithering), with a six-colour version for screens on older firmware (render), and checked for nudity and profanity. Returns a creative_id and an image of what the screen will show. Photos work; large, high-contrast words read best from a distance.",
       "inputSchema": {
         "type": "object",
         "properties": {
