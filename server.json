@@ -3,7 +3,7 @@
   "name": "marketing.wall/platform",
   "title": "Wall Marketing",
   "description": "Book ads on screens in venues, or earn commission signing venues up as an ambassador.",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "websiteUrl": "https://www.wall.marketing/developers",
   "repository": {
     "url": "https://github.com/WallMarketing/wall-marketing-mcp",

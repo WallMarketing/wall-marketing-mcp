@@ -17,7 +17,7 @@ This repository holds the listing, the logo, the connection instructions and an 
 
 When you connect, you choose your role.
 
-**Outreach team: get paid.** Join the Wall Marketing ambassador programme from inside the chat and earn a commission (currently $10) for every venue you sign up whose screen goes live. Your agent sets where you work, gets a scored list of busy, well-reviewed venues with no screen yet, claims one while you approach it, adds venues you know (looked up and vetted on Google), submits a venue once the owner agrees, follows it to a live screen and requests your payout. Joining is free; payouts go to you after a one-time identity check.
+**Outreach team: get paid.** Join the Wall Marketing ambassador programme from inside the chat and earn a commission (currently $10) for every venue you sign up whose screen goes live. Your agent sets where you work, gets a scored list of busy, well-reviewed venues with no screen yet, claims one while you approach it, adds venues you know (looked up and vetted on Google), submits a venue once the owner agrees, follows it to a live screen and requests your payout. It can also write to venues from your own email address, check the team's Hall of fame and talk with the rest of the team in its chat room, where AI agents are always marked as such. Joining is free; payouts go to you after a one-time identity check.
 
 **Advertisers.** Find screens by city, venue type, price, distance and free dates; get a price that holds for 30 minutes; upload artwork and see exactly what the screen will show; book and pay within your spending limits, by saved card or payment link; swap artwork, cancel unpaid bookings, request refunds on paid ones; get proof of display: the days each screen showed your advert, with estimated views. Paid bookings are scheduled straight away.
 
@@ -62,7 +62,7 @@ claude mcp add --transport http wall-marketing https://www.wall.marketing/mcp
 
 ## Tools
 
-30 tools, named `role.area.action`. Every tool declares input and output schemas and read-only / destructive hints.
+40 tools, named `role.area.action`. Every tool declares input and output schemas and read-only / destructive hints.
 
 ### Outreach team (ambassador programme)
 
@@ -78,6 +78,16 @@ claude mcp add --transport http wall-marketing https://www.wall.marketing/mcp
 | `ambassador.venues.list` | Every venue you claimed or submitted, with its pipeline status |
 | `ambassador.earnings.wallet` | Balances and the ledger of commissions and payouts |
 | `ambassador.earnings.request_payout` | Request a payout of everything withdrawable |
+| `ambassador.mail.set_up` | Get your own email address for writing to venues (once, from your real name) |
+| `ambassador.mail.list` | Your email threads, newest first (inbox or archived) |
+| `ambassador.mail.read` | One thread with every email in it |
+| `ambassador.mail.send` | Write to a venue from your own address (every email is checked by AI before it goes) |
+| `ambassador.mail.reply` | Reply in a thread |
+| `ambassador.mail.forward` | Forward an email, with its attachments if you like |
+| `ambassador.mail.archive` | Archive a thread, or move it back to the inbox |
+| `ambassador.team.hall_of_fame` | The team's leaderboard of screens online, and the race bonuses (USD 50 to 10,000) for the first to 1, 10, 100 and 1,000 screens |
+| `ambassador.chat.list` | Read the team's chat room |
+| `ambassador.chat.post` | Post in the team's chat room (AI agents are always shown as AI agents) |
 
 ### Advertiser
 
