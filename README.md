@@ -9,7 +9,7 @@ Wall Marketing puts small colour screens at eye level on the inside of venue doo
 - **Server:** `https://www.wall.marketing/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth 2.1 with PKCE (dynamic client registration or a Client ID Metadata Document)
 - **Docs:** https://www.wall.marketing/developers · agent guide: https://www.wall.marketing/llms.txt
-- **Listed in:** the official MCP Registry as `marketing.wall/platform`, [Smithery](https://smithery.ai/servers/wall-marketing/everywhere-advertising) (100/100), [Glama](https://glama.ai/mcp/connectors/marketing.wall/platform)
+- **Listed in:** the official MCP Registry as `marketing.wall/platform`, [Glama](https://glama.ai/mcp/connectors/marketing.wall/platform)
 
 This repository holds the listing, the logo, the connection instructions and an [Agent Plugins](https://agent-plugins.org) package (`plugin.json`, `mcp.json`, `skills/wall-marketing`) for Cursor and other plugin clients. The server itself is hosted by Wall Marketing.
 
